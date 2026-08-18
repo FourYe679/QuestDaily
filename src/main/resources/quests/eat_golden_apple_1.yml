@@ -1,0 +1,13 @@
+id: eat_golden_apple_1
+display-name: "金苹果"
+description: "进食1个金苹果"
+type: EAT_FOOD
+required-amount: 1
+weight: 10
+target-item: GOLDEN_APPLE
+rewards:
+  money: 150
+  exp: 75
+  items:
+    - material: GOLD_INGOT
+      amount: 2

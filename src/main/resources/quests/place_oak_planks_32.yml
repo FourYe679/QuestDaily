@@ -1,0 +1,13 @@
+id: place_oak_planks_32
+display-name: "木匠"
+description: "放置32个橡木板"
+type: PLACE_BLOCKS
+required-amount: 32
+weight: 10
+target-item: OAK_PLANKS
+rewards:
+  money: 80
+  exp: 40
+  items:
+    - material: STICK
+      amount: 4

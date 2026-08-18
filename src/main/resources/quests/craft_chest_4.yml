@@ -1,0 +1,13 @@
+id: craft_chest_4
+display-name: "收纳专家"
+description: "合成4个箱子"
+type: CRAFT_ITEMS
+required-amount: 4
+weight: 10
+target-item: CHEST
+rewards:
+  money: 80
+  exp: 40
+  items:
+    - material: OAK_PLANKS
+      amount: 8

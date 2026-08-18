@@ -1,0 +1,12 @@
+id: enchant_5
+display-name: "附魔师"
+description: "附魔5件装备"
+type: ENCHANT_ITEMS
+required-amount: 5
+weight: 10
+rewards:
+  money: 200
+  exp: 100
+  items:
+    - material: ENCHANTING_TABLE
+      amount: 1

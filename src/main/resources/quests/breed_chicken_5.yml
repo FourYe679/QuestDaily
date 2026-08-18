@@ -1,0 +1,13 @@
+id: breed_chicken_5
+display-name: "养鸡场"
+description: "繁殖5只鸡"
+type: BREED_ANIMALS
+required-amount: 5
+weight: 10
+target-entity: CHICKEN
+rewards:
+  money: 80
+  exp: 40
+  items:
+    - material: WHEAT_SEEDS
+      amount: 8

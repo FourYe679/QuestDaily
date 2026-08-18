@@ -1,0 +1,12 @@
+id: plant_50
+display-name: "农业专家"
+description: "种植或开垦50次"
+type: PLANT_CROPS
+required-amount: 50
+weight: 10
+rewards:
+  money: 200
+  exp: 100
+  items:
+    - material: PUMPKIN_SEEDS
+      amount: 8

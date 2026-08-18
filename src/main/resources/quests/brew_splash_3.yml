@@ -1,0 +1,13 @@
+id: brew_splash_3
+display-name: "喷溅药剂"
+description: "酿造3瓶喷溅药水"
+type: BREW_POTIONS
+required-amount: 3
+weight: 10
+target-item: SPLASH_POTION
+rewards:
+  money: 120
+  exp: 60
+  items:
+    - material: BLAZE_ROD
+      amount: 1

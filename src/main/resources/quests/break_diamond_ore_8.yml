@@ -1,0 +1,13 @@
+id: break_diamond_ore_8
+display-name: "钻石矿工"
+description: "挖掘8个钻石矿"
+type: BREAK_BLOCKS
+required-amount: 8
+weight: 10
+target-item: DIAMOND
+rewards:
+  money: 200
+  exp: 100
+  items:
+    - material: DIAMOND
+      amount: 2

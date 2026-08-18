@@ -1,0 +1,12 @@
+id: reach_2000
+display-name: "冒险家"
+description: "移动2000格"
+type: REACH_LOCATION
+required-amount: 2000
+weight: 10
+rewards:
+  money: 200
+  exp: 100
+  items:
+    - material: ENDER_PEARL
+      amount: 2

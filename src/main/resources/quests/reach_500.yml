@@ -1,0 +1,12 @@
+id: reach_500
+display-name: "旅行者"
+description: "移动500格"
+type: REACH_LOCATION
+required-amount: 500
+weight: 10
+rewards:
+  money: 100
+  exp: 50
+  items:
+    - material: COMPASS
+      amount: 1

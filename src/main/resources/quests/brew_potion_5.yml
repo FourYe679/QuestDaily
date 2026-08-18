@@ -1,0 +1,13 @@
+id: brew_potion_5
+display-name: "药剂新手"
+description: "酿造5瓶药水"
+type: BREW_POTIONS
+required-amount: 5
+weight: 10
+target-item: POTION
+rewards:
+  money: 100
+  exp: 50
+  items:
+    - material: BLAZE_POWDER
+      amount: 2

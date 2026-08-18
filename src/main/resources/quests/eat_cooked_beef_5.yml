@@ -1,0 +1,13 @@
+id: eat_cooked_beef_5
+display-name: "牛排食客"
+description: "进食5个牛排"
+type: EAT_FOOD
+required-amount: 5
+weight: 10
+target-item: COOKED_BEEF
+rewards:
+  money: 80
+  exp: 40
+  items:
+    - material: BEEF
+      amount: 4

@@ -1,0 +1,13 @@
+id: break_gold_ore_16
+display-name: "金矿工"
+description: "挖掘16个金矿"
+type: BREAK_BLOCKS
+required-amount: 16
+weight: 10
+target-item: RAW_GOLD
+rewards:
+  money: 150
+  exp: 75
+  items:
+    - material: GOLD_INGOT
+      amount: 3

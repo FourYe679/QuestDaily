@@ -1,0 +1,13 @@
+id: break_iron_ore_16
+display-name: "铁矿工"
+description: "挖掘16个铁矿"
+type: BREAK_BLOCKS
+required-amount: 16
+weight: 10
+target-item: RAW_IRON
+rewards:
+  money: 120
+  exp: 60
+  items:
+    - material: IRON_INGOT
+      amount: 4

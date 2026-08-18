@@ -1,0 +1,13 @@
+id: breed_pig_5
+display-name: "养猪专业户"
+description: "繁殖5头猪"
+type: BREED_ANIMALS
+required-amount: 5
+weight: 10
+target-entity: PIG
+rewards:
+  money: 100
+  exp: 50
+  items:
+    - material: CARROT
+      amount: 4

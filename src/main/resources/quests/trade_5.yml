@@ -1,0 +1,12 @@
+id: trade_5
+display-name: "商人"
+description: "与村民交易5次"
+type: TRADE
+required-amount: 5
+weight: 10
+rewards:
+  money: 150
+  exp: 75
+  items:
+    - material: EMERALD
+      amount: 6

@@ -1,0 +1,13 @@
+id: smelt_cooked_beef_16
+display-name: "厨师"
+description: "烹饪16个牛排"
+type: SMELT_ITEMS
+required-amount: 16
+weight: 10
+target-item: COOKED_BEEF
+rewards:
+  money: 100
+  exp: 50
+  items:
+    - material: BEEF
+      amount: 8

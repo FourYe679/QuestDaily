@@ -1,0 +1,13 @@
+id: fish_pufferfish_3
+display-name: "河豚捕手"
+description: "钓到3条河豚"
+type: FISH_ITEMS
+required-amount: 3
+weight: 10
+target-item: PUFFERFISH
+rewards:
+  money: 120
+  exp: 60
+  items:
+    - material: PRISMARINE_CRYSTALS
+      amount: 1

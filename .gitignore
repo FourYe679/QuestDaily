@@ -1,0 +1,15 @@
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Build
+target/*
+!target/QuestDaily-1.0.0.jar
+*.class
+
+# Other
+*.log

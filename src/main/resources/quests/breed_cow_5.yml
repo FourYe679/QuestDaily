@@ -1,0 +1,13 @@
+id: breed_cow_5
+display-name: "牧场主"
+description: "繁殖5头牛"
+type: BREED_ANIMALS
+required-amount: 5
+weight: 10
+target-entity: COW
+rewards:
+  money: 100
+  exp: 50
+  items:
+    - material: WHEAT
+      amount: 4

@@ -1,0 +1,12 @@
+id: enchant_3
+display-name: "附魔学徒"
+description: "附魔3件装备"
+type: ENCHANT_ITEMS
+required-amount: 3
+weight: 10
+rewards:
+  money: 150
+  exp: 75
+  items:
+    - material: BOOK
+      amount: 2

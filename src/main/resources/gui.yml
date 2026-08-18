@@ -1,0 +1,168 @@
+# ===========================================
+# QuestDaily - GUI 界面配置
+# ===========================================
+# 本文件控制任务面板的布局和显示
+# 修改后使用 /quest reload 重载
+#
+# ===========================================
+# 槽位编号参考图（54格大箱子 = 6行 x 9列）
+# ===========================================
+#  0  1  2  3  4  5  6  7  8     ← 第1行（信息按钮在4）
+#  9 10 11 12 13 14 15 16 17    ← 第2行（任务）
+# 18 19 20 21 22 23 24 25 26    ← 第3行（任务）
+# 27 28 29 30 31 32 33 34 35    ← 第4行（任务）
+# 36 37 38 39 40 41 42 43 44    ← 第5行（任务）
+# 45 46 47 48 49 50 51 52 53    ← 第6行（导航按钮）
+#
+# 底部按钮布局:
+#  45(上一页)    49(关闭)    53(下一页)
+#
+# ===========================================
+# 可用占位符说明（在 name/lore 中使用）
+# ===========================================
+# {quest_name}   - 任务名称
+# {quest_type}   - 任务类型显示名
+# {description}  - 任务描述
+# {current}      - 当前进度
+# {required}     - 所需数量
+# {target}       - 目标名称
+# {reward_money} - 金币奖励
+# {reward_exp}   - 经验奖励
+# {reward_items} - 物品奖励摘要
+#
+# 信息按钮专用占位符:
+# {total}        - 任务总数
+# {accepted}     - 已接取数
+# {completed}    - 已完成数
+# {uncompleted}  - 未完成数
+# {reset_time}   - 每日重置时间
+# {page}         - 当前页码
+# {max_page}     - 总页数
+#
+# ===========================================
+# 按钮材质说明
+# ===========================================
+# 所有按钮支持以下材质:
+#   1. 普通材质: material: BARRIER（支持大小写）
+#   2. 头颅材质: material: PLAYER_HEAD + head-texture: "base64字符串"
+#      head-texture 为可选字段，仅当 material 为 PLAYER_HEAD 时生效
+#      base64 字符串可从 minecraft-heads.com 或 qukenon.ru 获取
+
+# GUI 窗口设置
+size: 54                          # 箱子大小：27=小箱子(3行) | 54=大箱子(6行)
+title: "&8&l每日任务"             # GUI 标题（支持颜色代码）
+
+# 背景填充物（填充空白槽位的装饰方块）
+filler:
+  enabled: true                   # 是否启用背景填充
+  material: GRAY_STAINED_GLASS_PANE # 填充物材质（支持大小写）
+  name: " "                       # 填充物名称（空格=不显示名）
+
+# 任务槽位设置
+# 任务会按类型分组排列，同类型的任务会排在一起
+# 当任务数量超过槽位数量时自动分页
+# 第1行放信息按钮，第2~5行放任务(28个)，第6行放导航按钮
+quest-slots: [10, 11, 12, 13, 14, 15, 16,
+              19, 20, 21, 22, 23, 24, 25,
+              28, 29, 30, 31, 32, 33, 34,
+              37, 38, 39, 40, 41, 42, 43]
+
+# 任务物品 - 按状态显示不同内容
+# 物品材质优先使用任务yml中的 gui-material，未配置则自动根据任务目标显示
+# 进行中的物品带附魔发光效果
+# 奖励在任务完成时自动发放，无需手动领取
+quest-item:
+  # 未接取状态 - 玩家尚未接取的任务
+  unaccepted:
+    material: BOOK
+    name: "&e{quest_name}"
+    lore:
+      - "&8&m━━━━━━━━━━━━━━━━━━&r"
+      - "&6&l  ✦ 任务接取 ✦"
+      - "&e{quest_name}"
+      - "&7描述: &f{description}"
+      - "&7类型: &f{quest_type}"
+      - "&7目标: &f{required} {target}"
+      - "&7奖励: &a{reward_money}金币 &7+ &b{reward_exp}经验"
+      - "&7物品奖励: &f{reward_items}"
+      - "&8&m━━━━━━━━━━━━━━━━━━&r"
+      - "&a▶ 点击接取任务"
+
+  # 已接取未完成状态 - 任务进行中
+  uncompleted:
+    material: ENCHANTED_BOOK
+    name: "&e{quest_name}"
+    lore:
+      - "&8&m━━━━━━━━━━━━━━━━━━&r"
+      - "&6&l    进行中..."
+      - "&e{quest_name}"
+      - "&7描述: &f{description}"
+      - "&7类型: &f{quest_type}"
+      - "&7进度: &f{current}&7/&f{required}"
+      - "&7奖励: &a{reward_money}金币 &7+ &b{reward_exp}经验"
+      - "&7物品奖励: &f{reward_items}"
+      - "&8&m━━━━━━━━━━━━━━━━━━&r"
+      - "&7▶ 进行中..."
+
+  # 已完成 - 奖励已自动发放
+  completed:
+    material: ENCHANTED_BOOK
+    name: "&a{quest_name} &a✔"
+    lore:
+      - "&8&m━━━━━━━━━━━━━━━━━━&r"
+      - "&a&l  ✔ 任务完成 ✔"
+      - "&e{quest_name}"
+      - "&7描述: &f{description}"
+      - "&a进度: &f{current}&7/&f{required} &a✔"
+      - "&7奖励: &a{reward_money}金币 &7+ &b{reward_exp}经验"
+      - "&7物品奖励: &f{reward_items}"
+      - "&a奖励已自动发放 ✔"
+      - "&8&m━━━━━━━━━━━━━━━━━━&r"
+
+# 底部按钮
+buttons:
+  # 信息按钮（第1行中间）— 显示任务统计和页码
+  info:
+    enabled: true
+    slot: 4
+    material: PLAYER_HEAD
+    head-texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmNkZTUxYmJhZWQyMWRlMDM2ODFiNDA0Y2VmMTRiMzIzYWJjMzRlNDVjZGY4ODk5ZjFmZTFjNzRkODM3OWI4ZCJ9fX0="
+    name: "&6&l任务统计"
+    lore:
+      - "&7今日任务: &f{total}"
+      - "&7已接取: &a{accepted}"
+      - "&7已完成: &a{completed}"
+      - "&7未完成: &c{uncompleted}"
+      - ""
+      - "&7当前页: &f{page}&7/&f{max_page}"
+      - "&7每日重置: &f{reset_time}"
+
+  # 上一页按钮（第6行左下角）— 仅在第2页及以后显示
+  prev-page:
+    enabled: true
+    slot: 45
+    material: PLAYER_HEAD
+    head-texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2YzZTdiY2E1YzY1MWJiYTI5Y2QzNTlkNWNkNDc0NDAyY2MyM2NhN2IzMDlkYzQ4NzM2NDM2YjlmMDU1YjkwNSJ9fX0="
+    name: "&e◀ 上一页"
+    lore:
+      - "&7点击查看上一页"
+
+  # 关闭按钮（第6行中间）— 底部正中间
+  close:
+    enabled: true
+    slot: 49
+    material: PLAYER_HEAD
+    head-texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDZhZTIxMWI0NDAzYjg5NjNjNjc0NWYzYzk4ZWJlNzNhMmI0ZTk3YzQwYTc4YjJmZDQwM2EwOWMwZmNhZDZkIn19fQ=="
+    name: "&c&l关闭"
+    lore:
+      - "&7点击关闭"
+
+  # 下一页按钮（第6行右下角）— 仅在还有下一页时显示
+  next-page:
+    enabled: true
+    slot: 53
+    material: PLAYER_HEAD
+    head-texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTc5YmVhZmNlMDgxZWRkMDEwZWViODhhNDZiNmYyMDk4ZjA1YWExNjc0NzgzYzgxOWJiZTlmOTM1ODFjN2UxOCJ9fX0="
+    name: "&e下一页 ▶"
+    lore:
+      - "&7点击查看下一页"

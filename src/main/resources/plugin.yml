@@ -1,0 +1,27 @@
+name: QuestDaily
+version: ${project.version}
+main: com.fourye.quest.QuestDaily
+api-version: 1.21.1
+authors: [FourYe]
+description: 每日任务系统 - 随机分配任务，完成后获得奖励
+
+depend: [Vault]
+softdepend: [PlaceholderAPI]
+
+commands:
+  quest:
+    description: 每日任务系统
+    usage: /quest [list|info|reload|reset|give|status]
+    aliases: [quests, daily, dailyquest]
+    permission: questdaily.use
+
+permissions:
+  questdaily.use:
+    description: 使用每日任务的基本权限
+    default: true
+  questdaily.admin:
+    description: 管理员权限
+    default: op
+  questdaily.bypass:
+    description: 免疫每日任务
+    default: false

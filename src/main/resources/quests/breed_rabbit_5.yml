@@ -1,0 +1,13 @@
+id: breed_rabbit_5
+display-name: "兔子繁殖"
+description: "繁殖5只兔子"
+type: BREED_ANIMALS
+required-amount: 5
+weight: 10
+target-entity: RABBIT
+rewards:
+  money: 120
+  exp: 60
+  items:
+    - material: CARROT
+      amount: 4

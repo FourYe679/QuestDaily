@@ -1,0 +1,13 @@
+id: collect_diamond_16
+display-name: "钻石矿工"
+description: "收集16个钻石"
+type: COLLECT_ITEMS
+required-amount: 16
+weight: 10
+target-item: DIAMOND
+rewards:
+  money: 200
+  exp: 100
+  items:
+    - material: EMERALD
+      amount: 2

@@ -1,0 +1,85 @@
+# ===========================================
+# 任务模板 - 自定义任务参考
+# ===========================================
+# 复制此文件并重命名（如 daily_my_quest.yml）即可创建新任务
+# 新建文件放到服务器 quests/ 目录即可自动加载
+# 修改后使用 /quest reload 重载
+#
+# ===========================================
+# 任务类型（type）可选值
+# ===========================================
+# KILL_MOBS      击杀怪物    需要 target-entity
+# COLLECT_ITEMS  收集物品    需要 target-item（拾取后自动计入进度）
+# FISH_ITEMS     钓鱼        需要 target-item
+# BREAK_BLOCKS   破坏方块    需要 target-item
+# PLACE_BLOCKS   放置方块    需要 target-item
+# CRAFT_ITEMS    合成物品    可选 target-item
+# ENCHANT_ITEMS  附魔物品    无需目标
+# TRADE          村民交易    无需目标
+# EAT_FOOD       食用食物    需要 target-item
+# TAME_ANIMALS   驯服动物    需要 target-entity
+# BREED_ANIMALS  繁殖动物    需要 target-entity
+# SMELT_ITEMS    熔炼物品    需要 target-item
+# BREW_POTIONS   酿造药水    无需目标
+# REACH_LOCATION 到达地点    需要 target-location
+# PLANT_CROPS    种植开垦    无需目标（种植种子或用锄头开垦土地均计入）
+# WALK_DISTANCE  行走格数    无需目标（行走/奔跑/跳跃格数自动计入）
+#
+# ===========================================
+# GUI 显示材质（gui-material + head-texture）
+# ===========================================
+# 优先级: head-texture > gui-material > 自动检测
+#
+# 方式1: 不填写 — 自动根据任务目标选择材质
+#   - target-item 存在时显示目标物品
+#   - target-entity 为 KILL_MOBS 时显示对应刷怪蛋
+#   - TAME_ANIMALS 显示骨头, BREED_ANIMALS 显示小麦
+#   - REACH_LOCATION 显示指南针, TRADE 显示绿宝石等
+#
+# 方式2: gui-material — 指定 Material 枚举值
+#   gui-material: DIAMOND_SWORD
+#
+# 方式3: head-texture — 使用自定义头颅材质（PLAYER_HEAD + base64）
+#   在GUI中显示为自定义头颅，优先级最高
+#   base64 字符串从 minecraft-heads.com 获取
+#   示例:
+#   head-texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUv...In19fQ=="
+#
+# 所有材质/实体名支持大小写: iron_ore / IRON_ORE / Iron_Ore 均可
+
+# ----- 任务基本配置 -----
+id: daily_template                 # 任务唯一ID（不可重复）
+display-name: "任务模板"           # GUI中显示的任务名称
+description: "任务描述"
+type: KILL_MOBS
+required-amount: 10
+weight: 10
+
+# ----- GUI 头颅材质（可选，优先级最高）-----
+# head-texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6..."
+
+# ----- GUI 普通材质（可选，优先级次于 head-texture）-----
+# gui-material: DIAMOND_SWORD
+
+# ----- 目标配置 -----
+target-entity: ZOMBIE
+# target-item: IRON_ORE
+# target-location:
+#   world: "world"
+#   x: 0
+#   y: 64
+#   z: 0
+#   radius: 10
+
+# ----- 奖励配置（任务完成自动发放）-----
+rewards:
+  money: 100.0
+  exp: 50
+  items:
+    - material: DIAMOND
+      amount: 1
+      name: "&b任务奖励钻石"
+      lore:
+        - "&7来自每日任务"
+    - material: IRON_INGOT
+      amount: 5

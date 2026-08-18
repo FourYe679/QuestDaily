@@ -1,0 +1,13 @@
+id: craft_torch_16
+display-name: "火把工匠"
+description: "合成16个火把"
+type: CRAFT_ITEMS
+required-amount: 16
+weight: 10
+target-item: TORCH
+rewards:
+  money: 60
+  exp: 30
+  items:
+    - material: COAL
+      amount: 4

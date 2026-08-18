@@ -1,0 +1,13 @@
+id: smelt_stone_32
+display-name: "炼石工"
+description: "熔炼32个石头"
+type: SMELT_ITEMS
+required-amount: 32
+weight: 10
+target-item: STONE
+rewards:
+  money: 80
+  exp: 40
+  items:
+    - material: COBBLESTONE
+      amount: 8

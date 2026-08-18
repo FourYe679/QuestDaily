@@ -1,0 +1,13 @@
+id: break_stone_32
+display-name: "采矿工"
+description: "挖掘32个石头"
+type: BREAK_BLOCKS
+required-amount: 32
+weight: 10
+target-item: STONE
+rewards:
+  money: 80
+  exp: 40
+  items:
+    - material: COBBLESTONE
+      amount: 8

@@ -1,0 +1,13 @@
+id: break_oak_log_16
+display-name: "伐木作业"
+description: "砍伐16个橡木"
+type: BREAK_BLOCKS
+required-amount: 16
+weight: 10
+target-item: OAK_LOG
+rewards:
+  money: 60
+  exp: 30
+  items:
+    - material: OAK_PLANKS
+      amount: 8

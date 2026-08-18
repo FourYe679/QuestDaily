@@ -1,0 +1,79 @@
+# ===========================================
+# QuestDaily - 语言/消息配置
+# ===========================================
+# 本文件控制所有玩家可见的文字消息
+# 支持 Minecraft 颜色代码: &0-9 &a-f &l&o&n&m&r 等
+# 修改后使用 /quest reload 重载
+
+# 聊天消息前缀（显示在部分系统消息前）
+prefix: "&8[&6任务&8] "
+
+# ===========================================
+# 可用占位符说明（在 chat/title/lore 中使用）
+# ===========================================
+# {quest_name}     - 任务名称（display-name）
+# {quest_type}     - 任务类型显示名（如"击杀怪物"）
+# {description}    - 任务描述
+# {current}        - 当前进度
+# {required}       - 所需数量
+# {target}         - 目标物品/实体名称
+# {reward_money}   - 金币奖励
+# {reward_exp}     - 经验奖励
+# {reward_items}   - 物品奖励摘要
+
+# ----- 接取任务消息 -----
+# 玩家在GUI点击接取任务时触发
+quest-accept:
+  chat:                         # 聊天栏消息（每行一条，支持颜色代码）
+    - "&8&m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━&r"
+    - "&6&l           ✦ 任务接取 ✦          &r"
+    - "&e            {quest_name}           &r"
+    - "&7  描述: &f{description}"
+    - "&7  目标: &f{required} {target}"
+    - "&7  奖励: &a{reward_money}金币 &7+ &b{reward_exp}经验 &r"
+    - "&7  物品奖励: &f{reward_items}"
+    - "&8&m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━&r"
+  title:                        # 屏幕中央大字提示
+    main: "&6✦ 任务接取 ✦"       # 主标题（大字）
+    sub: "&e{quest_name}"       # 副标题（小字）
+  sound: BLOCK_NOTE_BLOCK_PLING # 触发音效（Sound枚举名）
+
+# ----- 任务完成消息 -----
+# 玩家达成任务目标时触发
+quest-complete:
+  chat:
+    - "&8&m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━&r"
+    - "&a&l         ✔ 任务完成 ✔         &r"
+    - "&e            {quest_name}           &r"
+    - "&a  奖励: {reward_money}金币 + {reward_exp}经验"
+    - "&a  物品奖励: {reward_items}"
+    - "&8&m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━&r"
+  title:
+    main: "&a✔ 任务完成"
+    sub: "&e{quest_name}"
+  sound: UI_TOAST_CHALLENGE_COMPLETE
+
+# ----- 全部完成消息 -----
+# 玩家完成所有任务时触发（仅一次）
+quest-all-complete:
+  chat:
+    - "&8&m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━&r"
+    - "&6&l         ★ 全部完成! ★         &r"
+    - "&e     你已完成今日所有任务      &r"
+    - "&7          明日再来挑战           &r"
+    - "&8&m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━&r"
+  title:
+    main: "&6★ 全部完成 ★"
+    sub: "&7明日再来挑战"
+  sound: UI_TOAST_CHALLENGE_COMPLETE
+
+# ----- 系统消息 -----
+no-permission: "&c你没有权限执行此操作"
+no-quest-available: "&7今日没有可接取的任务"
+reload: "&a配置已重新加载"
+gui-title: "&8&l每日任务"
+gui-accept: "&a▶ 点击接取任务"
+gui-completed: "&a✔ 已完成"
+gui-uncompleted: "&7进行中..."
+gui-claim: "&e▶ 点击领取奖励"
+gui-claimed: "&7已领取"

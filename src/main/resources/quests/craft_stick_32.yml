@@ -1,0 +1,13 @@
+id: craft_stick_32
+display-name: "木棍工"
+description: "合成32个木棍"
+type: CRAFT_ITEMS
+required-amount: 32
+weight: 10
+target-item: STICK
+rewards:
+  money: 50
+  exp: 25
+  items:
+    - material: OAK_PLANKS
+      amount: 4

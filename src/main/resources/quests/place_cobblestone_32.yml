@@ -1,0 +1,13 @@
+id: place_cobblestone_32
+display-name: "建筑工"
+description: "放置32个圆石"
+type: PLACE_BLOCKS
+required-amount: 32
+weight: 10
+target-item: COBBLESTONE
+rewards:
+  money: 80
+  exp: 40
+  items:
+    - material: STONE
+      amount: 8

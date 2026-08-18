@@ -1,0 +1,12 @@
+id: reach_5000
+display-name: "探险大师"
+description: "移动5000格"
+type: REACH_LOCATION
+required-amount: 5000
+weight: 10
+rewards:
+  money: 300
+  exp: 150
+  items:
+    - material: ELYTRA
+      amount: 1

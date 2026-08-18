@@ -1,0 +1,12 @@
+id: trade_3
+display-name: "小商人"
+description: "与村民交易3次"
+type: TRADE
+required-amount: 3
+weight: 10
+rewards:
+  money: 120
+  exp: 60
+  items:
+    - material: EMERALD
+      amount: 4

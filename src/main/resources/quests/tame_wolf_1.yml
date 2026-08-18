@@ -1,0 +1,13 @@
+id: tame_wolf_1
+display-name: "驯狼师"
+description: "驯服1只狼"
+type: TAME_ANIMALS
+required-amount: 1
+weight: 10
+target-entity: WOLF
+rewards:
+  money: 100
+  exp: 50
+  items:
+    - material: BONE
+      amount: 8

@@ -1,0 +1,13 @@
+id: place_dirt_32
+display-name: "土地开发"
+description: "放置32个泥土"
+type: PLACE_BLOCKS
+required-amount: 32
+weight: 10
+target-item: DIRT
+rewards:
+  money: 50
+  exp: 25
+  items:
+    - material: GRASS_BLOCK
+      amount: 4

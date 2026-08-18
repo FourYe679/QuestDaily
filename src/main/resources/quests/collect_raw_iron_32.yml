@@ -1,0 +1,13 @@
+id: collect_raw_iron_32
+display-name: "粗铁收集"
+description: "收集32个粗铁"
+type: COLLECT_ITEMS
+required-amount: 32
+weight: 10
+target-item: RAW_IRON
+rewards:
+  money: 100
+  exp: 50
+  items:
+    - material: IRON_INGOT
+      amount: 4

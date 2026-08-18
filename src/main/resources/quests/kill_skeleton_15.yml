@@ -1,0 +1,13 @@
+id: kill_skeleton_15
+display-name: "骷髅猎人"
+description: "击杀15只骷髅"
+type: KILL_MOBS
+required-amount: 15
+weight: 10
+target-entity: SKELETON
+rewards:
+  money: 150
+  exp: 75
+  items:
+    - material: BONE
+      amount: 4

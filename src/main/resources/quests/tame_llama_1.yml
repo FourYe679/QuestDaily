@@ -1,0 +1,13 @@
+id: tame_llama_1
+display-name: "驯羊驼师"
+description: "驯服1只羊驼"
+type: TAME_ANIMALS
+required-amount: 1
+weight: 10
+target-entity: LLAMA
+rewards:
+  money: 100
+  exp: 50
+  items:
+    - material: HAY_BLOCK
+      amount: 2

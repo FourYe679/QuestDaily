@@ -1,0 +1,13 @@
+id: eat_bread_10
+display-name: "面包爱好者"
+description: "进食10个面包"
+type: EAT_FOOD
+required-amount: 10
+weight: 10
+target-item: BREAD
+rewards:
+  money: 60
+  exp: 30
+  items:
+    - material: WHEAT
+      amount: 4

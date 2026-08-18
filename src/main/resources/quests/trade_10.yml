@@ -1,0 +1,12 @@
+id: trade_10
+display-name: "大商人"
+description: "与村民交易10次"
+type: TRADE
+required-amount: 10
+weight: 10
+rewards:
+  money: 200
+  exp: 100
+  items:
+    - material: EMERALD
+      amount: 10

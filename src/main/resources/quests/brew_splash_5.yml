@@ -1,0 +1,13 @@
+id: brew_splash_5
+display-name: "高级药剂师"
+description: "酿造5瓶喷溅药水"
+type: BREW_POTIONS
+required-amount: 5
+weight: 10
+target-item: SPLASH_POTION
+rewards:
+  money: 200
+  exp: 100
+  items:
+    - material: GLOWSTONE_DUST
+      amount: 4

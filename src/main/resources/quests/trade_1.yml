@@ -1,0 +1,12 @@
+id: trade_1
+display-name: "商人新手"
+description: "与村民交易1次"
+type: TRADE
+required-amount: 1
+weight: 10
+rewards:
+  money: 80
+  exp: 40
+  items:
+    - material: EMERALD
+      amount: 2

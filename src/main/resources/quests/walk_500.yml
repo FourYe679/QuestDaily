@@ -1,0 +1,12 @@
+id: walk_500
+display-name: "行者"
+description: "行走500格"
+type: WALK_DISTANCE
+required-amount: 500
+weight: 10
+rewards:
+  money: 100
+  exp: 50
+  items:
+    - material: LEATHER_BOOTS
+      amount: 1

@@ -1,0 +1,13 @@
+id: smelt_gold_16
+display-name: "炼金工"
+description: "熔炼16个金锭"
+type: SMELT_ITEMS
+required-amount: 16
+weight: 10
+target-item: GOLD_INGOT
+rewards:
+  money: 120
+  exp: 60
+  items:
+    - material: RAW_GOLD
+      amount: 8

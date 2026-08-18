@@ -1,0 +1,13 @@
+id: brew_potion_10
+display-name: "药剂师"
+description: "酿造10瓶药水"
+type: BREW_POTIONS
+required-amount: 10
+weight: 10
+target-item: POTION
+rewards:
+  money: 200
+  exp: 100
+  items:
+    - material: NETHER_WART
+      amount: 4

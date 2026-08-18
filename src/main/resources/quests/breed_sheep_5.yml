@@ -1,0 +1,13 @@
+id: breed_sheep_5
+display-name: "牧羊人"
+description: "繁殖5只羊"
+type: BREED_ANIMALS
+required-amount: 5
+weight: 10
+target-entity: SHEEP
+rewards:
+  money: 100
+  exp: 50
+  items:
+    - material: WHEAT
+      amount: 4

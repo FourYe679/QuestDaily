@@ -1,0 +1,12 @@
+id: enchant_20
+display-name: "附魔宗师"
+description: "附魔20件装备"
+type: ENCHANT_ITEMS
+required-amount: 20
+weight: 10
+rewards:
+  money: 500
+  exp: 250
+  items:
+    - material: NETHERITE_INGOT
+      amount: 1

@@ -1,0 +1,64 @@
+# ===========================================
+# QuestDaily - 主配置文件
+# ===========================================
+# 本文件控制插件的核心行为和性能参数
+# 修改后使用 /quest reload 重载
+
+# ----- 基础设置 -----
+# 每日任务数量（预留字段，当前版本所有任务均显示在GUI中，玩家手动接取）
+daily-quest-count: 3
+
+# 每日重置时间（24小时制，到点自动清除玩家已接取的任务进度）
+# 格式: "HH:MM"，例如 "00:00" 表示每天凌晨0点重置
+reset-time: "00:00"
+
+# 是否启用 Vault 经济系统（用于发放金币奖励）
+# 需要服务器已安装 Vault 和经济插件（如 EssentialsX、CMI 等）
+use-vault: true
+
+# 是否启用 PlaceholderAPI 变量支持
+# 需要服务器已安装 PlaceholderAPI 插件
+# 变量: %questdaily_accepted% 已接取数, %questdaily_completed% 已完成数, %questdaily_claimed% 已领取数
+use-placeholderapi: false
+
+# ----- Title 屏幕设置 -----
+# 控制任务接取/完成时屏幕中央显示的大字提示
+title:
+  enabled: true              # 是否启用 Title 提示
+  fade-in: 10                # 淡入时间（tick，20tick=1秒）
+  stay: 60                   # 停留时间（tick）
+  fade-out: 10               # 淡出时间（tick）
+
+# ----- 聊天栏提示设置 -----
+# 控制任务接取/完成时聊天栏的框线消息
+chat:
+  notify-on-accept: true      # 接取任务时发送聊天提示
+  notify-on-complete: true   # 完成任务时发送聊天提示
+
+# ----- 奖励设置 -----
+# 任务完成时自动发放奖励，无需在GUI手动领取
+reward:
+  drop-on-full-inv: true      # 背包满时奖励物品是否掉落地面
+  play-effect-on-reward: true # 发放奖励时是否播放粒子效果
+
+# ===========================================
+# 异步与性能设置
+# ===========================================
+# 这些参数影响插件的运行性能，一般不需要修改
+# 如果服务器玩家数量多（50+），可适当增大线程池
+
+async:
+  thread-pool-size: 4         # 异步线程池大小（用于数据保存等IO操作）
+  auto-save-interval: 30      # 自动保存间隔（秒）
+  async-timeout: 5000         # 异步操作超时（毫秒）
+
+# ----- 缓存设置 -----
+# 玩家数据缓存在内存中，定期异步保存到磁盘
+cache:
+  auto-save: true             # 启用定期自动保存
+  save-on-quit: true          # 玩家退出时保存数据
+  save-on-disable: true       # 插件关闭时保存所有在线玩家数据
+
+# ----- 任务调度设置 -----
+tasks:
+  collect-check-interval: 100 # 收集类任务检测间隔（tick，100=5秒）

@@ -1,0 +1,12 @@
+id: plant_100
+display-name: "农业大亨"
+description: "种植或开垦100次"
+type: PLANT_CROPS
+required-amount: 100
+weight: 10
+rewards:
+  money: 300
+  exp: 150
+  items:
+    - material: HAY_BLOCK
+      amount: 4

@@ -1,0 +1,13 @@
+id: fish_tropical_5
+display-name: "热带鱼猎人"
+description: "钓到5条热带鱼"
+type: FISH_ITEMS
+required-amount: 5
+weight: 10
+target-item: TROPICAL_FISH
+rewards:
+  money: 100
+  exp: 50
+  items:
+    - material: CORAL
+      amount: 2

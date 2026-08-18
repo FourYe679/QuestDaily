@@ -1,0 +1,13 @@
+id: place_glass_16
+display-name: "玻璃工匠"
+description: "放置16个玻璃"
+type: PLACE_BLOCKS
+required-amount: 16
+weight: 10
+target-item: GLASS
+rewards:
+  money: 100
+  exp: 50
+  items:
+    - material: SAND
+      amount: 8

@@ -1,0 +1,13 @@
+id: collect_oak_log_64
+display-name: "伐木工"
+description: "收集64个橡木原木"
+type: COLLECT_ITEMS
+required-amount: 64
+weight: 10
+target-item: OAK_LOG
+rewards:
+  money: 80
+  exp: 40
+  items:
+    - material: COAL
+      amount: 8

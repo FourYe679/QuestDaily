@@ -1,0 +1,12 @@
+id: enchant_10
+display-name: "附魔大师"
+description: "附魔10件装备"
+type: ENCHANT_ITEMS
+required-amount: 10
+weight: 10
+rewards:
+  money: 300
+  exp: 150
+  items:
+    - material: EXPERIENCE_BOTTLE
+      amount: 4

@@ -1,0 +1,13 @@
+id: place_torch_16
+display-name: "光明使者"
+description: "放置16个火把"
+type: PLACE_BLOCKS
+required-amount: 16
+weight: 10
+target-item: TORCH
+rewards:
+  money: 60
+  exp: 30
+  items:
+    - material: COAL
+      amount: 4

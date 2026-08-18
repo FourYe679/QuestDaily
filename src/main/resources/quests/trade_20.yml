@@ -1,0 +1,12 @@
+id: trade_20
+display-name: "商业大亨"
+description: "与村民交易20次"
+type: TRADE
+required-amount: 20
+weight: 10
+rewards:
+  money: 300
+  exp: 150
+  items:
+    - material: EMERALD
+      amount: 16

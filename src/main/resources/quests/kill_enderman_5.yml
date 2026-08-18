@@ -1,0 +1,13 @@
+id: kill_enderman_5
+display-name: "末影终结"
+description: "击杀5只末影人"
+type: KILL_MOBS
+required-amount: 5
+weight: 10
+target-entity: ENDERMAN
+rewards:
+  money: 200
+  exp: 100
+  items:
+    - material: ENDER_PEARL
+      amount: 2

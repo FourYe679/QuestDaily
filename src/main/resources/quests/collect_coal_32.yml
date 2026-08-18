@@ -1,0 +1,13 @@
+id: collect_coal_32
+display-name: "煤矿工人"
+description: "收集32个煤炭"
+type: COLLECT_ITEMS
+required-amount: 32
+weight: 10
+target-item: COAL
+rewards:
+  money: 60
+  exp: 30
+  items:
+    - material: TORCH
+      amount: 8

@@ -1,0 +1,13 @@
+id: brew_lingering_3
+display-name: "滞留药剂"
+description: "酿造3瓶滞留药水"
+type: BREW_POTIONS
+required-amount: 3
+weight: 10
+target-item: LINGERING_POTION
+rewards:
+  money: 150
+  exp: 75
+  items:
+    - material: DRAGON_BREATH
+      amount: 1

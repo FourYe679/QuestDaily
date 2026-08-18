@@ -1,0 +1,13 @@
+id: tame_horse_1
+display-name: "驯马师"
+description: "驯服1匹马"
+type: TAME_ANIMALS
+required-amount: 1
+weight: 10
+target-entity: HORSE
+rewards:
+  money: 120
+  exp: 60
+  items:
+    - material: SADDLE
+      amount: 1

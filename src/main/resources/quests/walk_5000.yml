@@ -1,0 +1,12 @@
+id: walk_5000
+display-name: "旅行家"
+description: "行走5000格"
+type: WALK_DISTANCE
+required-amount: 5000
+weight: 10
+rewards:
+  money: 300
+  exp: 150
+  items:
+    - material: DIAMOND_BOOTS
+      amount: 1

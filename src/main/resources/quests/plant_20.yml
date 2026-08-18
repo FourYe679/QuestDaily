@@ -1,0 +1,12 @@
+id: plant_20
+display-name: "农夫"
+description: "种植或开垦20次"
+type: PLANT_CROPS
+required-amount: 20
+weight: 10
+rewards:
+  money: 100
+  exp: 50
+  items:
+    - material: WHEAT
+      amount: 4

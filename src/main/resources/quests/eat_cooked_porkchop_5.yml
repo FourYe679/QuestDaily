@@ -1,0 +1,13 @@
+id: eat_cooked_porkchop_5
+display-name: "猪排食客"
+description: "进食5个熟猪排"
+type: EAT_FOOD
+required-amount: 5
+weight: 10
+target-item: COOKED_PORKCHOP
+rewards:
+  money: 80
+  exp: 40
+  items:
+    - material: PORKCHOP
+      amount: 4

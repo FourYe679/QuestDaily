@@ -1,0 +1,13 @@
+id: kill_creeper_10
+display-name: "苦力怕终结者"
+description: "击杀10只苦力怕"
+type: KILL_MOBS
+required-amount: 10
+weight: 10
+target-entity: CREEPER
+rewards:
+  money: 150
+  exp: 75
+  items:
+    - material: GUNPOWDER
+      amount: 2

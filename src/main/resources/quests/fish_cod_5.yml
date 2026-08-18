@@ -1,0 +1,13 @@
+id: fish_cod_5
+display-name: "钓鱼新手"
+description: "钓到5条鳕鱼"
+type: FISH_ITEMS
+required-amount: 5
+weight: 10
+target-item: COD
+rewards:
+  money: 80
+  exp: 40
+  items:
+    - material: COOKED_COD
+      amount: 3

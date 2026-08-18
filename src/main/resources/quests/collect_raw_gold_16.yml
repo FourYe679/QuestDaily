@@ -1,0 +1,13 @@
+id: collect_raw_gold_16
+display-name: "粗金收集"
+description: "收集16个粗金"
+type: COLLECT_ITEMS
+required-amount: 16
+weight: 10
+target-item: RAW_GOLD
+rewards:
+  money: 150
+  exp: 75
+  items:
+    - material: GOLD_INGOT
+      amount: 2

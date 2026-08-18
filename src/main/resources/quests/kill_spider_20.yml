@@ -1,0 +1,13 @@
+id: kill_spider_20
+display-name: "蛛网清理"
+description: "击杀20只蜘蛛"
+type: KILL_MOBS
+required-amount: 20
+weight: 10
+target-entity: SPIDER
+rewards:
+  money: 120
+  exp: 60
+  items:
+    - material: STRING
+      amount: 4

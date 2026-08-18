@@ -1,0 +1,13 @@
+id: smelt_glass_32
+display-name: "玻璃工"
+description: "熔炼32个玻璃"
+type: SMELT_ITEMS
+required-amount: 32
+weight: 10
+target-item: GLASS
+rewards:
+  money: 80
+  exp: 40
+  items:
+    - material: SAND
+      amount: 8

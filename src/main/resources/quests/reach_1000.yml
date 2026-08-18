@@ -1,0 +1,12 @@
+id: reach_1000
+display-name: "远行家"
+description: "移动1000格"
+type: REACH_LOCATION
+required-amount: 1000
+weight: 10
+rewards:
+  money: 150
+  exp: 75
+  items:
+    - material: MAP
+      amount: 1

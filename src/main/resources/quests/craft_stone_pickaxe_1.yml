@@ -1,0 +1,13 @@
+id: craft_stone_pickaxe_1
+display-name: "工具匠"
+description: "合成1把石镐"
+type: CRAFT_ITEMS
+required-amount: 1
+weight: 10
+target-item: STONE_PICKAXE
+rewards:
+  money: 100
+  exp: 50
+  items:
+    - material: COBBLESTONE
+      amount: 8

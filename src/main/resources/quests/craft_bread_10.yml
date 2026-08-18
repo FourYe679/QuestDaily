@@ -1,0 +1,13 @@
+id: craft_bread_10
+display-name: "面包师"
+description: "合成10个面包"
+type: CRAFT_ITEMS
+required-amount: 10
+weight: 10
+target-item: BREAD
+rewards:
+  money: 80
+  exp: 40
+  items:
+    - material: WHEAT
+      amount: 4

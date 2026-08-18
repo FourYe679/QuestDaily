@@ -1,0 +1,12 @@
+id: plant_10
+display-name: "农夫新手"
+description: "种植或开垦10次"
+type: PLANT_CROPS
+required-amount: 10
+weight: 10
+rewards:
+  money: 60
+  exp: 30
+  items:
+    - material: WHEAT_SEEDS
+      amount: 8

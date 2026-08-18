@@ -1,0 +1,13 @@
+id: fish_cod_15
+display-name: "渔业大亨"
+description: "钓到15条鳕鱼"
+type: FISH_ITEMS
+required-amount: 15
+weight: 10
+target-item: COD
+rewards:
+  money: 150
+  exp: 75
+  items:
+    - material: FISHING_ROD
+      amount: 1

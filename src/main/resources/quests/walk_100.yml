@@ -1,0 +1,12 @@
+id: walk_100
+display-name: "步行者"
+description: "行走100格"
+type: WALK_DISTANCE
+required-amount: 100
+weight: 10
+rewards:
+  money: 50
+  exp: 25
+  items:
+    - material: BREAD
+      amount: 4

@@ -1,0 +1,12 @@
+id: walk_2000
+display-name: "马拉松"
+description: "行走2000格"
+type: WALK_DISTANCE
+required-amount: 2000
+weight: 10
+rewards:
+  money: 200
+  exp: 100
+  items:
+    - material: IRON_BOOTS
+      amount: 1

@@ -1,0 +1,12 @@
+id: reach_100
+display-name: "探索者"
+description: "移动100格"
+type: REACH_LOCATION
+required-amount: 100
+weight: 10
+rewards:
+  money: 50
+  exp: 25
+  items:
+    - material: BREAD
+      amount: 4

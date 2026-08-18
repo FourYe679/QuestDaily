@@ -1,0 +1,13 @@
+id: fish_salmon_5
+display-name: "鲑鱼垂钓"
+description: "钓到5条鲑鱼"
+type: FISH_ITEMS
+required-amount: 5
+weight: 10
+target-item: SALMON
+rewards:
+  money: 80
+  exp: 40
+  items:
+    - material: COOKED_SALMON
+      amount: 3

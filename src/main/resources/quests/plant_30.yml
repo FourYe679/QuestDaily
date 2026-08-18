@@ -1,0 +1,12 @@
+id: plant_30
+display-name: "熟练农夫"
+description: "种植或开垦30次"
+type: PLANT_CROPS
+required-amount: 30
+weight: 10
+rewards:
+  money: 150
+  exp: 75
+  items:
+    - material: CARROT
+      amount: 4

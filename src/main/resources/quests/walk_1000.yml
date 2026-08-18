@@ -1,0 +1,12 @@
+id: walk_1000
+display-name: "徒步者"
+description: "行走1000格"
+type: WALK_DISTANCE
+required-amount: 1000
+weight: 10
+rewards:
+  money: 150
+  exp: 75
+  items:
+    - material: FEATHER
+      amount: 4
